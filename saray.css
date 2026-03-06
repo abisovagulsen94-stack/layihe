@@ -1,0 +1,122 @@
+.desk {
+  background: radial-gradient(circle, #92562d 0%, #225c5c 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* ADD THESE TWO LINES */
+  width: 100vw;
+  height: 100vh;
+
+  margin: 0;
+}
+
+/* Also add this to make sure the edges are clean */
+body,
+html {
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* This prevents scrollbars if the paper fits */
+}
+
+.paper {
+  /* A warm, aged paper color */
+  background-color: #e8d5b5;
+
+  /* This adds a "noise" or texture effect using a gradient */
+  background-image:
+    linear-gradient(
+      30deg,
+      #dfc9a5 12%,
+      transparent 12.5%,
+      transparent 87%,
+      #dfc9a5 87.5%,
+      #dfc9a5
+    ),
+    linear-gradient(
+      150deg,
+      #dfc9a5 12%,
+      transparent 12.5%,
+      transparent 87%,
+      #dfc9a5 87.5%,
+      #dfc9a5
+    ),
+    linear-gradient(
+      30deg,
+      #dfc9a5 12%,
+      transparent 12.5%,
+      transparent 87%,
+      #dfc9a5 87.5%,
+      #dfc9a5
+    );
+  background-size: 4px 4px; /* Makes the texture very subtle */
+
+  width: 90%;
+  max-width: 850px;
+  padding: 50px;
+  border: 1px solid #c2a378; /* Slightly darker border */
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.5),
+    inset 0 0 80px rgba(139, 105, 63, 0.2); /* Soft inner glow for depth */
+
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  position: relative;
+}
+
+.header {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  border-bottom: 2px solid #5d4037;
+  padding-bottom: 15px;
+  color: #5d4037;
+  letter-spacing: 2px;
+}
+
+/* This creates the side-by-side layout for image and text */
+.main-content {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start; /* Aligns top of image with top of text */
+  gap: 30px;
+}
+
+/* 1. Linkin özünü ram edirik */
+a {
+  display: inline-block;
+  text-decoration: none;
+  cursor: default; /* Linkin boş sahəsində ox işarəsi qalsın */
+  line-height: 0;   /* Şəklin altındakı görünməz boşluğu silir */
+}
+
+/* 2. Sənin şəklinin kodu */
+.image {
+  width: 275px;
+  height: 183px;
+  object-fit: cover;
+  border: 8px solid #f0f0f0;
+  box-shadow: 2px 4px 15px rgba(0, 0, 0, 0.3);
+  transform: rotate(-1deg);
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+  
+  /* ƏSAS HİSSƏ: Kursor yalnız şəkildə dəyişsin */
+  cursor: pointer; 
+  display: block;
+}
+
+/* 3. Animasiya yalnız şəklin üstünə gələndə işləsin */
+.image:hover {
+  transform: scale(1.1) rotate(0deg); /* Böyüyəndə həm də düzəlsin (opsional) */
+}
+
+
+.text-body {
+  flex: 1;
+  font-size: 18px;
+  color: #2b1d0e;
+  line-height: 1.7;
+  text-align: justify;
+}

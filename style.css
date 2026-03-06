@@ -1,0 +1,91 @@
+body {
+  background: radial-gradient(circle, #92562d 0%, #225c5c 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+}
+
+.paper {
+  background: #fdf5e6;
+  width: 85%;
+  max-width: 650px;
+  height: 450px;
+  padding: 50px;
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.8),
+    inset 0 0 100px rgba(210, 180, 140, 0.3);
+  border: 1px solid #d2b48c;
+  font-family: "Times New Roman", serif;
+  position: relative;
+}
+
+.header {
+  text-align: center;
+  font-weight: bold;
+  border-bottom: 2px solid #5d4037;
+  margin-bottom: 30px;
+  color: #5d4037;
+  letter-spacing: 2px;
+}
+
+#typewriter {
+  font-size: 20px;
+  color: #2b1d0e;
+  line-height: 1.8;
+  font-style: italic;
+  white-space: pre-wrap;
+}
+
+.ink-cursor {
+  font-weight: bold;
+  color: #5d4037;
+  animation: blink 0.8s infinite;
+}
+
+span {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+/* 1. Kağızın ölçüsünü tənzimləyirik ki, şəkil içəri sığsın */
+.paper {
+    background: #fdf5e6;
+    width: 85%;
+    max-width: 650px;
+    height: auto; /* Sabit 450px-i sildik ki, şəkil aşağıdan daşmasın */
+    min-height: 450px; 
+    padding: 50px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.8), inset 0 0 100px rgba(238, 163, 126, 0.3);
+    border: 1px solid #c2b9ae;
+    font-family: 'Times New Roman', serif;
+    position: relative;
+}
+
+/* 2. Şəklin həm dizaynı, həm mərkəzlənməsi, həm də məsafəsi */
+.image {
+    /* Dizayn (Sənin istədiyin Polaroid effekti) */
+    object-fit: cover;
+    box-shadow: 2px 4px 15px rgba(0, 0, 0, 0.3);
+    /* Mərkəzləmə və Məsafə */
+    display: block;       /* Şəkli blok edir */
+    margin: 50px auto;    /* 50px yuxarıdan və aşağıdan boşluq qoyur, 'auto' mərkəzə gətirir */
+    
+    /* Link deyilse kursor ox qalsın */
+    cursor: default; 
+}
+
+
+
+
+
+
